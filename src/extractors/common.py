@@ -98,16 +98,30 @@ def detect_tiermaker_regions(image, header):
 
 
 def estimate_grid_period(image, x_start):
-    """Estimate a repeated square tile period from vertical image edges."""
-    gray = cv2.cvtColor(image[:, x_start:], cv2.COLOR_BGR2GRAY)
-    signal = np.abs(np.diff(gray.astype('float32'), axis=0)).mean(axis=1)
-    signal -= signal.mean()
+    """Estimate square tile spacing from both horizontal and vertical edges."""
+    gray = cv2.cvtColor(
+        image[:, x_start:], cv2.COLOR_BGR2GRAY).astype('float32')
+    signals = []
+    for axis in (0, 1):
+        edges = np.abs(np.diff(gray, axis=axis))
+        signal = edges.mean(axis=1 - axis)
+        signals.append(signal - signal.mean())
+
     low = max(8, int(image.shape[0] * 0.04))
     high = max(low + 1, int(image.shape[0] * 0.25))
-    scores = [
-        (float(np.dot(signal[:-period], signal[period:])), period)
-        for period in range(low, min(high, len(signal)))
-    ]
+    scores = []
+    for period in range(low, min(high, len(signals[0]), len(signals[1]))):
+        correlations = []
+        for signal in signals:
+            before = signal[:-period]
+            after = signal[period:]
+            denominator = np.linalg.norm(before) * np.linalg.norm(after)
+            correlations.append(
+                float(np.dot(before, after) / denominator)
+                if denominator else 0.0
+            )
+        # Prefer the fundamental tile spacing over a strong multiple of it.
+        scores.append((sum(correlations) / period, period))
     if not scores:
         raise ValueError('Unable to estimate TierMaker tile size')
     return max(scores)[1]

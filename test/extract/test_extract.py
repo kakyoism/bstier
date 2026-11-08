@@ -17,6 +17,7 @@ import importlib
 # 3rd party
 import kkpyutil as util
 import pytest
+import numpy as np
 
 # project
 _cm = util.init_repo(__file__, appdepth=3, repodepth=3)
@@ -29,7 +30,7 @@ _paths.caseOrgDir = osp.join(_paths.caseDir, '_org')
 _paths.caseGenDir = osp.join(_paths.caseDir, '_gen')
 _paths.caseRefDir = osp.join(_paths.caseDir, '_ref')
 core = importlib.import_module('core')
-from extractors.common import assign_unique_candidates
+from extractors.common import assign_unique_candidates, estimate_grid_period
 from extractors.deepdraft import resolve_deepdraft_tier_labels
 from extractors.labels import recognize_tier_label
 
@@ -152,6 +153,22 @@ def test_tiermaker_extraction_resolves_known_ambiguous_tiles(tmp_path):
     ]
     assert {'colt', 'otis'} <= set(names)
     assert len(names) == len(set(names))
+
+
+def test_tiermaker_grid_period_uses_tile_spacing_with_alternating_rows():
+    period = 24
+    image = np.full((period * 12, period * 8, 3), 60, dtype='uint8')
+    for row in range(12):
+        top = row * period
+        image[top:top + 2, :] = 250
+        line = top + (5 if row % 2 == 0 else 12)
+        image[line:line + 2, :] = 180
+    for column in range(8):
+        left = column * period
+        image[:, left:left + 2] = 250
+        image[:, left + 7:left + 9] = 230
+
+    assert estimate_grid_period(image, 0) == period
 
 
 def test_candidate_assignment_retries_displaced_tiles():

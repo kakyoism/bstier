@@ -47,7 +47,7 @@
             "damagePerShot": 230,
             "maxDPS": 960,
             "range": 9.0,
-            "shape": "multiShot",
+            "shape": "pulses",
             "tags": ["turret"]
         },
         "speedUnits": 600,
