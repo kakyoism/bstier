@@ -28,7 +28,7 @@
                 "type": "scaler",
                 "target": "damage",
                 "value": 1.35
-            },                
+            },
             "damagePerHit": null,
             "projectiles": null,
             "damagePerShot": null,
@@ -48,7 +48,9 @@
             "maxDPS": 960,
             "range": 9.0,
             "shape": "pulses",
-            "tags": ["turret"]
+            "tags": [
+                "turret"
+            ]
         },
         "speedUnits": 600,
         "gadgets": [
@@ -110,25 +112,48 @@
         "health": 7800,
         "mainAttack": {
             "name": "Swamp Swipe",
+            "breakdown": "Dash/Jump Attack (Increases when Enraged)",
             "damagePerHit": 2600,
+            "projectiles": 1,
             "damagePerShot": 2600,
             "maxDPS": 1238,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Dash/Jump Attack (Increases when Enraged)",
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 2.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Stalker",
-            "damagePerShot": 0,
             "breakdown": "Gains pulsing invisibility + Reveals enemies",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "invisible"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "N/A",
+            "breakdown": "N/A",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "poison"
             ]
         },
         "speedUnits": 855,
@@ -191,30 +216,51 @@
         "health": 6800,
         "mainAttack": {
             "name": "Fire Starter",
+            "breakdown": "420 x 40 (Continuous stream)",
             "damagePerHit": 420,
+            "projectiles": 40,
             "damagePerShot": 16800,
             "maxDPS": 2800,
-            "durationSeconds": 6,
             "ammo": 3,
-            "projectiles": 40,
             "shape": "multiShot",
-            "breakdown": "420 x 40 (Continuous stream)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 0.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing"
-            ]
+            ],
+            "durationSeconds": 6
         },
         "super": {
             "name": "Pour It Up",
-            "damagePerShot": 3840,
             "breakdown": "960 x 4 (Ignited oil puddle)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3840,
+            "maxDPS": null,
             "range": 8.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "burn",
                 "control"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Burnout",
+            "breakdown": "Super's oil spill area is increased, and the fire lasts 3 seconds longer.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -276,26 +322,50 @@
         "health": 6200,
         "mainAttack": {
             "name": "Piercing Arrow",
-            "damagePerHit": [440, 4000],
+            "breakdown": "Min 440 to Max 4400 (Charge-based, 3s to max out)",
+            "damagePerHit": [
+                440,
+                4000
+            ],
+            "projectiles": 1,
             "damagePerShot": 4000,
             "maxDPS": 833,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Min 440 to Max 4400 (Charge-based, 3s to max out)",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Welcome to the Swamp",
-            "damagePerShot": 4260,
             "breakdown": "(1000+65) x 4 pulses Angelo creates a poison cloud that lasts for 8 seconds and damages enemies. While in the cloud, Angelo's arrows become poisoned, dealing extra damage overtime",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4260,
+            "maxDPS": null,
             "range": 2.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "poison"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "In My Element",
+            "breakdown": "Love Swamp is bigger and follows Angelo.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 855,
         "gadgets": [
@@ -359,23 +429,44 @@
         "health": 11800,
         "mainAttack": {
             "name": "Sweep",
+            "breakdown": "Cone Damage (Increases with Rage), rage scaled 1600 => 2400 => 2400 => 3200",
             "damagePerHit": 3200,
+            "projectiles": 1,
             "damagePerShot": 3200,
             "maxDPS": 1714,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Cone Damage (Increases with Rage), rage scaled 1600 => 2400 => 2400 => 3200",
             "range": 4.7,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Rat Attack",
-            "damagePerShot": 4800,
             "breakdown": "600 x 8 (Rats swarm enemies)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4800,
+            "maxDPS": null,
             "range": 4.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Rat King",
+            "breakdown": "Super launches 5 more Rats.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -436,23 +527,44 @@
         "health": 5400,
         "mainAttack": {
             "name": "Undiluted",
+            "breakdown": "800 x 2 (Area/Damage over Time)",
             "damagePerHit": 800,
+            "projectiles": 2,
             "damagePerShot": 1600,
             "maxDPS": 800,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "singleShot",
-            "breakdown": "800 x 2 (Area/Damage over Time)",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Last Call",
-            "damagePerShot": 8000,
             "breakdown": "800 x 2 x 5 (Area/Damage over Time)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 8000,
+            "maxDPS": null,
             "range": 7.3,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Last Call (Hypercharge)",
+            "breakdown": "The Super has an increased radius and fires more bottles.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -522,23 +634,47 @@
         "health": 5600,
         "mainAttack": {
             "name": "Big Sting",
-            "damagePerHit": [1600, 4000],
+            "breakdown": "Charged Shot (1600 base)",
+            "damagePerHit": [
+                1600,
+                4000
+            ],
+            "projectiles": 1,
             "damagePerShot": 1778,
             "maxDPS": 4444,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Charged Shot (1600 base)",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 0.9,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Swarm",
-            "damagePerShot": 1400,
             "breakdown": "200 x 7 (Drones) + Slow",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1400,
+            "maxDPS": null,
             "range": 7.67,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Protect the Queen",
+            "breakdown": "Bea's Super projectiles split into two at max distance or on hit, increasing effective range and area.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -599,25 +735,46 @@
         "health": 5800,
         "mainAttack": {
             "name": "Shock Wave",
+            "breakdown": "Piercing Projectile (Bounces to enemies)",
             "damagePerHit": 2280,
+            "projectiles": 1,
             "damagePerShot": 2280,
             "maxDPS": 1628,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Piercing Projectile (Bounces to enemies)",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "crowdControl"
             ]
         },
         "super": {
             "name": "Spotter",
-            "damagePerShot": 1100,
             "breakdown": "Marks enemy for amplified damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1100,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Magnetic",
+            "breakdown": "Belle's spotting shot automatically follows the closest target.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -682,27 +839,50 @@
         "health": 5200,
         "mainAttack": {
             "name": "Icy Cone",
+            "breakdown": "1320 x 6 pulses, Area Projectile (Leaves damaging/healing puddle)",
             "damagePerHit": 1320,
+            "projectiles": 1,
             "damagePerShot": 7920,
             "maxDPS": 1320,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "heal": 660,
-            "breakdown": "1320 x 6 pulses, Area Projectile (Leaves damaging/healing puddle)",
             "range": 6.3,
+            "scaling": null,
             "reloadSeconds": 2.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "heal"
-            ]
+            ],
+            "heal": 660
         },
         "super": {
             "name": "Melt Down",
-            "damagePerShot": 10960,
-            "heal": 660,
             "breakdown": "Dash(3040) + Area (Leaves damaging/healing puddle)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 10960,
+            "maxDPS": null,
             "range": 6.33,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "heal"
+            ],
+            "heal": 660,
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Double Scoops",
+            "breakdown": "Berry's Super creates double the ice cream puddles.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "heal"
             ]
@@ -771,23 +951,44 @@
         "health": 10000,
         "mainAttack": {
             "name": "Three Strikes",
+            "breakdown": "Melee Swipe",
             "damagePerHit": 2800,
+            "projectiles": 1,
             "damagePerShot": 2800,
             "maxDPS": 3500,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Melee Swipe",
             "range": 3.7,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Spitball",
-            "damagePerShot": 1800,
             "breakdown": "Bouncing Bubble",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1800,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Out of Bounds",
+            "breakdown": "Bibi's Super splits when hitting an enemy.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -848,29 +1049,50 @@
         "health": 7600,
         "mainAttack": {
             "name": "Eagle-Eyed",
+            "breakdown": "1400 x 3 (Arrows)",
             "damagePerHit": 1400,
+            "projectiles": 3,
             "damagePerShot": 4200,
             "maxDPS": 2471,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "1400 x 3 (Arrows)",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 1.7,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Catch a Fox",
-            "damagePerShot": 8640,
             "breakdown": "2880 x 3 (Mines)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 8640,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak",
                 "grassbreak"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Catch a Bear",
+            "breakdown": "Bo's traps now deploy 5 mines instead of 3 and they do not override existing mines, making the possible total mines to be 8.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -934,29 +1156,50 @@
         "health": 10000,
         "mainAttack": {
             "name": "BATTLE BUMPER",
+            "breakdown": "1480 (roll)+1480(spike), Rolling impact damage, scaled by speed",
             "damagePerHit": 2960,
+            "projectiles": 1,
             "damagePerShot": 2960,
             "maxDPS": 1345,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "1480 (roll)+1480(spike), Rolling impact damage, scaled by speed",
             "range": 1.0,
+            "scaling": null,
             "reloadSeconds": 2.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "dash"
             ]
         },
         "super": {
             "name": "OVERDRIVE",
-            "damagePerShot": 7000,
             "breakdown": "1400 * 5 pulses, Bolt goes into overdrive, gaining speed and damage reduction, leaving a damaging trail behind him.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 7000,
+            "maxDPS": null,
             "range": 1.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "knockback",
                 "shield"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Overdrive",
+            "breakdown": "Gain speed and damage reduction and leaving damaging trail behind.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 545,
         "gadgets": [
@@ -1024,15 +1267,41 @@
         "health": 10000,
         "mainAttack": {
             "name": "Goo Shot",
-            "damagePerHit": [2240, 1160],
-            "damagePerShot": [2440, 3480],
-            "maxDPS": [2440, 1740],
-            "ammo": 3,
-            "projectiles": [1, 3],
-            "shape": ["singleShot", "multiShot"],
             "breakdown": "Under assassin (Clyde) mode 1160 x 3 (Slow Projectiles) - *Clyde Mode*",
-            "range": [9.0, 5.0],
-            "reloadSeconds": [1.0, 2.0],
+            "damagePerHit": [
+                2240,
+                1160
+            ],
+            "projectiles": [
+                1,
+                3
+            ],
+            "damagePerShot": [
+                2440,
+                3480
+            ],
+            "maxDPS": [
+                2440,
+                1740
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "multiShot"
+            ],
+            "range": [
+                9.0,
+                5.0
+            ],
+            "scaling": null,
+            "reloadSeconds": [
+                1.0,
+                2.0
+            ],
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "multi-shot"
@@ -1040,11 +1309,29 @@
         },
         "super": {
             "name": "Cannonball",
-            "damagePerShot": 2000,
             "breakdown": "Eject (Bonnie Mode) + Stun",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
-            "tags": []
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Daredevil",
+            "breakdown": "Bonnie stuns enemies when firing and landing from Clyde, plus she spits damage dealing teeth around her.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "stun"
+            ]
         },
         "speedUnits": 630,
         "gadgets": [
@@ -1106,26 +1393,47 @@
         "health": 6000,
         "mainAttack": {
             "name": "Rockin' Rocket",
+            "breakdown": "Single Missile + Splash",
             "damagePerHit": 2320,
+            "projectiles": 1,
             "damagePerShot": 2320,
             "maxDPS": 1190,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single Missile + Splash",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.9,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Rocket Rain",
-            "damagePerShot": 18720,
             "breakdown": "2080 x 9 (Missiles)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 18720,
+            "maxDPS": null,
             "range": 8.67,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Rocket Barrage",
+            "breakdown": "Brock fires a Rocket Barrage, raining down rockets in the targeted area simultaneously in four waves.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -1187,26 +1495,49 @@
         "health": 10000,
         "mainAttack": {
             "name": "Close-Range Shotgun",
+            "breakdown": "880 x 5",
             "damagePerHit": 880,
+            "projectiles": 5,
             "damagePerShot": 4400,
             "maxDPS": 2750,
             "ammo": 3,
-            "projectiles": 5,
             "shape": "scattered",
-            "breakdown": "880 x 5",
             "range": 5.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Takedown",
-            "damagePerShot": 2000,
             "breakdown": "Charge Damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 11.67,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun",
                 "wallbreak"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Jaws of Steel",
+            "breakdown": "Bull takes 80% less damage while using Bulldozer (Super).",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "stun"
             ]
         },
         "speedUnits": 800,
@@ -1269,23 +1600,44 @@
         "health": 10000,
         "mainAttack": {
             "name": "Lens Flare",
+            "breakdown": "Max damage (Closer deals more)",
             "damagePerHit": 2760,
+            "projectiles": 1,
             "damagePerShot": 2760,
             "maxDPS": 1533,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Max damage (Closer deals more)",
             "range": 5.3,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Montage",
-            "damagePerShot": 1600,
             "breakdown": "Damage Reflection + Shield",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1600,
+            "maxDPS": null,
             "range": 0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Plot Armor",
+            "breakdown": "Buster's Shield is now 360 degrees around him and reflected projectiles deal more damage.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -1346,23 +1698,47 @@
         "health": 10000,
         "mainAttack": {
             "name": "Torpedo Throw",
+            "breakdown": "840 x 5 (Melee Swipes)",
             "damagePerHit": 840,
+            "projectiles": 5,
             "damagePerShot": 4200,
             "maxDPS": 2520,
             "ammo": 3,
-            "projectiles": 5,
             "shape": "multiShot",
-            "breakdown": "840 x 5 (Melee Swipes)",
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Buzz Off",
-            "damagePerShot": 0,
             "breakdown": "Dash + Stun",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "stun",
+                "teleport"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Buzzwatch",
+            "breakdown": "Buzz's torpedo can now be used again if he hits a wall.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "stun",
                 "teleport"
@@ -1429,15 +1805,20 @@
         "health": 5200,
         "mainAttack": {
             "name": "Poison Dose",
+            "breakdown": "680 x 3 (Damage/Heal over Time)",
             "damagePerHit": 680,
+            "projectiles": 3,
             "damagePerShot": 2040,
             "maxDPS": 1457,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "680 x 3 (Damage/Heal over Time)",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "heal",
@@ -1446,14 +1827,34 @@
         },
         "super": {
             "name": "Full Cure",
-            "damagePerShot": 3000,
             "breakdown": "Area Damage/Heal (Inverts Attack)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3000,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "heal",
                 "poison",
                 "wallpass"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Unstable Concoction",
+            "breakdown": "Byron's Super now fires his main attack in multiple directions from the Super's point of impact.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "piercing",
+                "heal",
+                "poison"
             ]
         },
         "speedUnits": 750,
@@ -1518,23 +1919,47 @@
         "health": 8400,
         "mainAttack": {
             "name": "Pickaxe",
+            "breakdown": "Piercing Throw (x2 damage on return)",
             "damagePerHit": 1640,
+            "projectiles": 2,
             "damagePerShot": 3280,
             "maxDPS": 820,
             "ammo": 1,
-            "projectiles": 2,
-            "shape": ["singleShot", "singleShot"],
-            "breakdown": "Piercing Throw (x2 damage on return)",
+            "shape": [
+                "singleShot",
+                "singleShot"
+            ],
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Tailspin",
-            "damagePerShot": 12000,
             "breakdown": "1000 x 12 (Spinning Damage)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 12000,
+            "maxDPS": null,
             "range": 3.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Flamespin",
+            "breakdown": "Carl's Super also sets enemies on fire, dealing damage over time.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -1599,28 +2024,49 @@
         "health": 7400,
         "mainAttack": {
             "name": "Yo-yo",
+            "breakdown": "Piercing Projectile (Returns to Charlie)",
             "damagePerHit": 1600,
+            "projectiles": 1,
             "damagePerShot": 1600,
             "maxDPS": 800,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Piercing Projectile (Returns to Charlie)",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Cocoon",
-            "damagePerShot": 0,
             "breakdown": "Disables enemy in a cocoon",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Pestilence",
+            "breakdown": "Cocoon spawns 3 spiders that seek and attack the nearest enemies.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -1680,23 +2126,69 @@
         "health": 7600,
         "mainAttack": {
             "name": "Surprise Attack",
-            "damagePerHit": [1280, 1280, 1280, 1280],
-            "damagePerShot": [1280, 2560, 3840, 5120],
-            "maxDPS": [674, 1347, 2021, 2695],
-            "ammo": 3,
-            "projectiles": [1, 2, 3, 4],
-            "shape": ["singleShot", "multiShot", "multiShot", "multiShot"],
             "breakdown": "1280 x 1-4 (Random number of bells)",
+            "damagePerHit": [
+                1280,
+                1280,
+                1280,
+                1280
+            ],
+            "projectiles": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "damagePerShot": [
+                1280,
+                2560,
+                3840,
+                5120
+            ],
+            "maxDPS": [
+                674,
+                1347,
+                2021,
+                2695
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "multiShot",
+                "multiShot",
+                "multiShot"
+            ],
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.9,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Super Surprise",
-            "damagePerShot": 0,
             "breakdown": "Random Super (5 possibilities)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Crunchy, Chewy, Gooey",
+            "breakdown": "Chester combines all his random Supers into one with larger area.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -1757,22 +2249,45 @@
         "health": 8800,
         "mainAttack": {
             "name": "Steam Engine",
+            "breakdown": "3x1080 (Min Range Damage)",
             "damagePerHit": 1080,
+            "projectiles": 3,
             "damagePerShot": 3240,
             "maxDPS": 1620,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "3x1080 (Min Range Damage)",
             "range": 6,
-            "reloadSeconds": 2.0
+            "scaling": null,
+            "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
+            "tags": []
         },
         "super": {
             "name": "Choo-Choo!",
-            "damagePerShot": 1600,
             "breakdown": "Dash to Post (Damage and Knockback)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1600,
+            "maxDPS": null,
             "range": 9.6,
+            "shape": null,
+            "tags": [],
             "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Full Steam Ahead",
+            "breakdown": "Chuck has unlimited range on his next dash and leaves clouds of damaging steam behind him.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -1827,23 +2342,66 @@
         "health": 7600,
         "mainAttack": {
             "name": "Power Wash",
-            "damagePerHit": [1400, 1500, 1600],
-            "damagePerShot": [1400, 3000, 6400],
-            "maxDPS": [700, 1500, 3200],
-            "ammo": 3,
-            "projectiles": [1, 2, 4],
-            "shape": ["singleShot", "multiShot", "multiShot"],
             "breakdown": "Varies by Stage (Max 4 projectiles)",
+            "damagePerHit": [
+                1400,
+                1500,
+                1600
+            ],
+            "projectiles": [
+                1,
+                2,
+                4
+            ],
+            "damagePerShot": [
+                1400,
+                3000,
+                6400
+            ],
+            "maxDPS": [
+                700,
+                1500,
+                3200
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "multiShot",
+                "multiShot"
+            ],
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Torrent",
-            "damagePerShot": 8400,
             "breakdown": "1600 x n + 1400 x m (Max Stage 3 Damage)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 8400,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "multi-shot"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Recall of Duty",
+            "breakdown": "Super projectiles return to Clancy, ready for attack again.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "multi-shot"
             ]
@@ -1908,23 +2466,44 @@
         "health": 7200,
         "mainAttack": {
             "name": "Taxing Shot",
+            "breakdown": "Percentage-based damage (High/Low HP)",
             "damagePerHit": 2200,
+            "projectiles": 1,
             "damagePerShot": 2200,
             "maxDPS": 1376,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Percentage-based damage (High/Low HP)",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Time to Collect",
-            "damagePerShot": 4400,
             "breakdown": "2200 x 2 (Dash back and forth)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4400,
+            "maxDPS": null,
             "range": 8.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Teen Spirit",
+            "breakdown": "Colette's spirit follows her during her dash, dealing the same damage and recharging her Super.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -1985,26 +2564,47 @@
         "health": 6200,
         "mainAttack": {
             "name": "Six-Shooters",
+            "breakdown": "720 x 6",
             "damagePerHit": 720,
+            "projectiles": 6,
             "damagePerShot": 4320,
             "maxDPS": 3323,
             "ammo": 3,
-            "projectiles": 6,
             "shape": "multiShot",
-            "breakdown": "720 x 6",
             "range": 9,
+            "scaling": null,
             "reloadSeconds": 1.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Bullet Storm",
-            "damagePerShot": 7680,
             "breakdown": "640 x 12",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 7680,
+            "maxDPS": null,
             "range": 11.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Dual Wielding",
+            "breakdown": "Super fires 120% wider, making it almost impossible to dodge.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -2066,23 +2666,44 @@
         "health": 7000,
         "mainAttack": {
             "name": "Fungal Frenzy",
+            "breakdown": "1600 x 2 (Mushroom projectiles)",
             "damagePerHit": 1600,
+            "projectiles": 2,
             "damagePerShot": 3200,
             "maxDPS": 2667,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1600 x 2 (Mushroom projectiles)",
             "range": 5.3,
+            "scaling": null,
             "reloadSeconds": 1.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Shadow Realm",
-            "damagePerShot": 1460,
             "breakdown": "Teleports Cordelius and target to Shadow Realm",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1460,
+            "maxDPS": null,
             "range": 7.33,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Complete Darkness",
+            "breakdown": "Upon entering the Shadow Realm, the enemy is slowed down.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -2143,29 +2764,59 @@
         "health": 6800,
         "mainAttack": {
             "name": "Orbit Shot",
-            "damagePerHit": [540, 2000],
-            "damagePerShot": [1500, 6000],
-            "maxDPS": [750, 1500],
-            "ammo": 3,
-            "projectiles": 1,
-            "shape": "multiShot",
             "breakdown": "Fires projectiles that orbit outwards, scaling in size and damage, scaling from 540 to 2000",
+            "damagePerHit": [
+                540,
+                2000
+            ],
+            "projectiles": 1,
+            "damagePerShot": [
+                1500,
+                6000
+            ],
+            "maxDPS": [
+                750,
+                1500
+            ],
+            "ammo": 3,
+            "shape": "multiShot",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "curved"
             ]
         },
         "super": {
             "name": "Gravity Magnet",
-            "damagePerShot": 1000,
             "breakdown": "Attracts all allied and enemy projectiles toward target enemy",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1000,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "control",
                 "pull"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Black Hole",
+            "breakdown": "Gravity Magnet now pulls surrounding enemy brawlers slightly toward the target.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -2233,23 +2884,44 @@
         "health": 5600,
         "mainAttack": {
             "name": "Poison Daggers",
+            "breakdown": "640 x 3 (Poison Damage Over Time)",
             "damagePerHit": 640,
+            "projectiles": 3,
             "damagePerShot": 1920,
             "maxDPS": 1371,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "640 x 3 (Poison Damage Over Time)",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Swoop",
-            "damagePerShot": 17920,
             "breakdown": "640 x 14 (Daggers per jump) + Poison",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 17920,
+            "maxDPS": null,
             "range": 8.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Utility Daggers",
+            "breakdown": "Crow's Super daggers return to him after reaching their maximum distance, piercing through enemies.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -2310,15 +2982,24 @@
         "health": 11200,
         "mainAttack": {
             "name": "Power Trio",
-            "damagePerHit": [800, 1400, 1600],
+            "breakdown": "Damian throws a vicious punch (1400). After 2 punches in a row, his next attack is an explosive kick (1600) that knocks back enemies and sets them on fire. After a delay, this fire explodes (800) and spreads to nearby enemies.",
+            "damagePerHit": [
+                800,
+                1400,
+                1600
+            ],
+            "projectiles": 1,
             "damagePerShot": 5200,
             "maxDPS": 1166,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Damian throws a vicious punch (1400). After 2 punches in a row, his next attack is an explosive kick (1600) that knocks back enemies and sets them on fire. After a delay, this fire explodes (800) and spreads to nearby enemies.",
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 1.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "area",
                 "delayed"
@@ -2326,14 +3007,30 @@
         },
         "super": {
             "name": "Mosh Pit",
-            "damagePerShot": 0,
             "breakdown": "Damian leaps and creates a personal Mosh Pit lasting seconds. Inside the pit, enemies are knocked back when hitting speakers, dealing Damage.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 6.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "turret",
                 "knockback"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Jump in the Fire",
+            "breakdown": "Super also sets the ground on fire, dealing 300 dps caught in the mosh pit.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -2401,23 +3098,44 @@
         "health": 11000,
         "mainAttack": {
             "name": "Double Barrel",
+            "breakdown": "480 x 10 (5 per shotgun)",
             "damagePerHit": 480,
+            "projectiles": 10,
             "damagePerShot": 4800,
             "maxDPS": 2668,
             "ammo": 3,
-            "projectiles": 10,
             "shape": "scattered",
-            "breakdown": "480 x 10 (5 per shotgun)",
             "range": 6.0,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Barrel Roll",
-            "damagePerShot": 800,
             "breakdown": "Impact Damage + Knockback",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 800,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Barrel O'Bullets",
+            "breakdown": "While using his Super, Darryl continuously fires shots from his shotguns in a circle around him, each shot deals 600 damage.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -2480,25 +3198,48 @@
         "health": 10400,
         "mainAttack": {
             "name": "Snack Attack",
+            "breakdown": "Area Damage/Heal (Closer deals more)",
             "damagePerHit": 2400,
+            "projectiles": 1,
             "damagePerShot": 2400,
             "maxDPS": 1600,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Area Damage/Heal (Closer deals more)",
             "range": 3.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "heal"
             ]
         },
         "super": {
             "name": "Second Serving",
-            "damagePerShot": 0,
             "breakdown": "Revives an ally or Doug with 100% HP",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 9.3,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "heal"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Free Toppings",
+            "breakdown": "Super-buffed allies also mirror out Doug's main attack.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "heal"
             ]
@@ -2563,23 +3304,59 @@
         "health": 11200,
         "mainAttack": {
             "name": "Dragon Swing / Firework",
-            "damagePerHit": [1200, 2800],
-            "damagePerShot": [1200, 2800],
-            "maxDPS": [1200, 2800],
-            "ammo": 3,
-            "projectiles": [1, 1],
-            "shape": ["singleShot", "singleShot"],
             "breakdown": "Melee/Ranged (Swings + Projectile)",
+            "damagePerHit": [
+                1200,
+                2800
+            ],
+            "projectiles": [
+                1,
+                1
+            ],
+            "damagePerShot": [
+                1200,
+                2800
+            ],
+            "maxDPS": [
+                1200,
+                2800
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "singleShot"
+            ],
             "range": 4.0,
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Dragon Rider",
-            "damagePerShot": 2240,
             "breakdown": "Mounted Dragon Form (Slightly slower, new attack)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2240,
+            "maxDPS": null,
             "range": 5.3,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Fire and Flames",
+            "breakdown": "Draco stays mounted on his Dragon until defeated! The fire breath is wider.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -2640,26 +3417,47 @@
         "health": 6000,
         "mainAttack": {
             "name": "Short Fuse",
+            "breakdown": "1600 x 2 (Explosion)",
             "damagePerHit": 1600,
+            "projectiles": 2,
             "damagePerShot": 3200,
             "maxDPS": 2285,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "scattered",
-            "breakdown": "1600 x 2 (Explosion)",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Big Barrel o' Boom",
-            "damagePerShot": 4400,
             "breakdown": "Large Explosion + Knockback",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4400,
+            "maxDPS": null,
             "range": 7.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Boom",
+            "breakdown": "Big Barrel o' Boom spawns 6 smaller, bouncing dynamites around the explosion.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -2721,23 +3519,44 @@
         "health": 7400,
         "mainAttack": {
             "name": "Fisticuffs",
+            "breakdown": "1080 x 2 (Punch)",
             "damagePerHit": 1080,
+            "projectiles": 2,
             "damagePerShot": 2160,
             "maxDPS": 1542,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1080 x 2 (Punch)",
             "range": 2.0,
+            "scaling": null,
             "reloadSeconds": 0.7,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Vault",
-            "damagePerShot": 0,
             "breakdown": "Leap + Speed Boost",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Apex Predator",
+            "breakdown": "Super charges 30% faster, and his movement speed is significantly increased.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -2798,27 +3617,48 @@
         "health": 13000,
         "mainAttack": {
             "name": "Fists of Fury",
+            "breakdown": "760 x 4",
             "damagePerHit": 760,
+            "projectiles": 4,
             "damagePerShot": 3040,
             "maxDPS": 3040,
             "ammo": 3,
-            "projectiles": 4,
             "shape": "multiShot",
-            "breakdown": "760 x 4",
             "range": 3.0,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Flying Elbow Drop",
-            "damagePerShot": 1920,
             "breakdown": "Area Splash",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1920,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak",
                 "burn"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Gravity Leap",
+            "breakdown": "Super brings enemies to the epicenter of the landing zone.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -2878,23 +3718,44 @@
         "health": 7800,
         "mainAttack": {
             "name": "Hair Spray",
+            "breakdown": "1120 x 3 (Damage over Time ticks)",
             "damagePerHit": 1120,
+            "projectiles": 3,
             "damagePerShot": 3360,
             "maxDPS": 2800,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "1120 x 3 (Damage over Time ticks)",
             "range": 6.7,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Caustic Cloud",
-            "damagePerShot": 2400,
             "breakdown": "480 x 5 (Damage over Time ticks) + Slow",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2400,
+            "maxDPS": null,
             "range": 6.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Haunt",
+            "breakdown": "The Super pulls enemies toward the center of the cloud.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -2955,26 +3816,51 @@
         "health": 6200,
         "mainAttack": {
             "name": "Egg-Splosion",
-            "damagePerHit": [800, 1040, 1280],
+            "breakdown": "Small (800) to Large (1280) Eggs",
+            "damagePerHit": [
+                800,
+                1040,
+                1280
+            ],
+            "projectiles": 1,
             "damagePerShot": 3120,
             "maxDPS": 1950,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Small (800) to Large (1280) Eggs",
             "range": 9.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Big Egg",
-            "damagePerShot": 6400,
             "breakdown": "400 * 4 pules * 4 eggs, Spawns 3 Hatchlings",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 6400,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "poison"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Egg-Splosion",
+            "breakdown": "Big Egg spawns 5 Hatchlings and all subsequent Hatchlings are faster.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -3034,23 +3920,50 @@
         "health": 9600,
         "mainAttack": {
             "name": "Kick",
-            "damagePerHit": [680, 2720],
+            "breakdown": "Kick (Failsafe Shoe: 700)",
+            "damagePerHit": [
+                680,
+                2720
+            ],
+            "projectiles": 1,
             "damagePerShot": 2720,
             "maxDPS": 2720,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Kick (Failsafe Shoe: 700)",
-            "range": [2.7, 9.0],
+            "range": [
+                2.7,
+                9.0
+            ],
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Dragon Kick",
-            "damagePerShot": 3000,
             "breakdown": "Chain Dash (up to 4 dashes)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3000,
+            "maxDPS": null,
             "range": 9.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Dragon Kick",
+            "breakdown": "Super travels through walls and leaves a trail of damaging popcorn.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -3111,23 +4024,47 @@
         "health": 7400,
         "mainAttack": {
             "name": "Chronal Beam",
-            "damagePerHit": [900, 1800],
+            "breakdown": "1800 center + 900 x 2 side, Single piercing projectile (Slows enemies)",
+            "damagePerHit": [
+                900,
+                1800
+            ],
+            "projectiles": 1,
             "damagePerShot": 3600,
             "maxDPS": 2769,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "1800 center + 900 x 2 side, Single piercing projectile (Slows enemies)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Temporal Warp",
-            "damagePerShot": 0,
             "breakdown": "Creates a field that reverses time (damage/position)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Temporal Travelling",
+            "breakdown": "Finx activates an additional Super area around him that follows his movement.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -3192,26 +4129,47 @@
         "health": 13600,
         "mainAttack": {
             "name": "Hammer Hit",
+            "breakdown": "Area of Effect (brief delay)",
             "damagePerHit": 2320,
+            "projectiles": 1,
             "damagePerShot": 2320,
             "maxDPS": 11600,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Area of Effect (brief delay)",
             "range": 6,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Frank's Fury",
-            "damagePerShot": 2480,
             "breakdown": "Area of Effect + Stun (long windup)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2480,
+            "maxDPS": null,
             "range": 6,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Angry Frank",
+            "breakdown": "Frank's Super is 35% larger and instantly recharges another Super.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -3275,23 +4233,44 @@
         "health": 8000,
         "mainAttack": {
             "name": "Polar Vortex",
+            "breakdown": "600 x 6 (Wide spread)",
             "damagePerHit": 600,
+            "projectiles": 6,
             "damagePerShot": 3600,
             "maxDPS": 3000,
             "ammo": 3,
-            "projectiles": 6,
             "shape": "scattered",
-            "breakdown": "600 x 6 (Wide spread)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Gust of Wind",
-            "damagePerShot": 1600,
             "breakdown": "Knockback + Damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1600,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Blizzard",
+            "breakdown": "Gust of Wind Super is wider and slows enemies by 30% for 3 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -3358,15 +4337,23 @@
         "health": 7600,
         "mainAttack": {
             "name": "Smoke Blast",
+            "breakdown": "Single target (splits into 6 at range)",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 1000,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single target (splits into 6 at range)",
-            "range": [5.7, 10.3],
+            "range": [
+                5.7,
+                10.3
+            ],
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "vision"
@@ -3374,10 +4361,26 @@
         },
         "super": {
             "name": "Magic Hand",
-            "damagePerShot": 0,
             "breakdown": "Pulls a single enemy to Gene",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Final Wish",
+            "breakdown": "Super gains a homing effect, and enemies pulled have their ammo emptied.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -3442,23 +4445,44 @@
         "health": 8200,
         "mainAttack": {
             "name": "Piroutte Power-up",
+            "breakdown": "Area of Effect around self over 3s time with accelerating 10 hits",
             "damagePerHit": 1200,
+            "projectiles": 1,
             "damagePerShot": 12000,
             "maxDPS": 5454,
             "ammo": 10,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Area of Effect around self over 3s time with accelerating 10 hits",
             "range": 3.3,
+            "scaling": null,
             "reloadSeconds": 0.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Shadow Puppet",
-            "damagePerShot": 3000,
             "breakdown": "Teleport hit and return",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3000,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 8.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 8.0
+        },
+        "hyper": {
+            "name": "Pas de Deux",
+            "breakdown": "Super now deals damage on the way back.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -3471,7 +4495,9 @@
             {
                 "name": "Disappearing Act",
                 "effect": "Creats an area that makes herself and allies invisible for 3 seconds.",
-                "tags": ["invisible"]
+                "tags": [
+                    "invisible"
+                ]
             }
         ],
         "starPowers": [
@@ -3519,24 +4545,50 @@
         "health": 7800,
         "mainAttack": {
             "name": "Glowbeam",
-            "damagePerHit": [220, 560],
+            "breakdown": "560 initial + 220 x pulses (3 per sec), Damages enemy and heals ally continuously while in contact, and stops when contact is lost",
+            "damagePerHit": [
+                220,
+                560
+            ],
+            "projectiles": 1,
             "damagePerShot": 560,
             "maxDPS": 660,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "heal": 900,
-            "breakdown": "560 initial + 220 x pulses (3 per sec), Damages enemy and heals ally continuously while in contact, and stops when contact is lost",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.7,
-            "tags": ["heal"]
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
+            "tags": [
+                "heal"
+            ],
+            "heal": 900
         },
         "super": {
             "name": "Creep from the Deep",
-            "damagePerShot": 1500,
             "breakdown": "Causes enemy facing him to run away out of fear for 2 seconds, while slowed down",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1500,
+            "maxDPS": null,
             "range": 3.0,
-            "chargeRate": 15.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 15.0
+        },
+        "hyper": {
+            "name": "",
+            "breakdown": "",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -3597,25 +4649,49 @@
         "health": 6800,
         "mainAttack": {
             "name": "Walking Cane",
+            "breakdown": "Linear Projectile",
             "damagePerHit": 2560,
+            "projectiles": 1,
             "damagePerShot": 2560,
             "maxDPS": 1828,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Linear Projectile",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Dimensional Doors",
-            "damagePerShot": 0,
             "breakdown": "Deploys two Teleportation Portals",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 6.3,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "teleport",
+                "wallpass"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Curtain Call",
+            "breakdown": "Dimensional Doors pull enemies toward them when placed.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "teleport",
                 "wallpass"
@@ -3684,23 +4760,44 @@
         "health": 7400,
         "mainAttack": {
             "name": "Coin Storm",
+            "breakdown": "560 x 8 + 840 * 4 (star power #1)",
             "damagePerHit": 560,
+            "projectiles": 9,
             "damagePerShot": 7840,
             "maxDPS": 4906,
             "ammo": 3,
-            "projectiles": 9,
             "shape": "scattered",
-            "breakdown": "560 x 8 + 840 * 4 (star power #1)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Cash Back",
-            "damagePerShot": 7200,
             "breakdown": "5 x (big (Banknotes) + small Return Damage), roughly 3600 + 3600 with asymmetric scattered damage pattern",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 7200,
+            "maxDPS": null,
             "range": 8.3,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Super Throw",
+            "breakdown": "Super travels farther and bounces off walls multiple times.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -3763,26 +4860,47 @@
         "health": 6000,
         "mainAttack": {
             "name": "Explosive Surprise",
+            "breakdown": "X-Shaped Explosion (Area Damage)",
             "damagePerHit": 2080,
+            "projectiles": 1,
             "damagePerShot": 2080,
             "maxDPS": 1040,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "X-Shaped Explosion (Area Damage)",
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Big Bomb",
-            "damagePerShot": 3200,
             "breakdown": "Large X-Shaped Explosion + Knockback",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3200,
+            "maxDPS": null,
             "range": 7.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallbreak"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Big Boom",
+            "breakdown": "Grom's Super fires 50% faster and spawns 4 mini-bombs upon impact.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -3842,24 +4960,47 @@
         "health": 6600,
         "mainAttack": {
             "name": "Spirit Blast",
+            "breakdown": "Pierces through enemies.",
             "damagePerHit": 2160,
+            "projectiles": 1,
             "damagePerShot": 2160,
             "maxDPS": 1440,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Pierces through enemies.",
             "range": 9.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Ghostly Projection",
-            "damagePerShot": 0,
             "breakdown": "Gives a shield (5200 HP) or heals an ally",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 7.67,
-            "chargeRate": 1.0,
-            "tags": []
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Phantom Train",
+            "breakdown": "The Super Shield/Heal effect is 30% stronger and leaves a ghost that applies fear to enemies.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "heal"
+            ]
         },
         "speedUnits": 750,
         "gadgets": [
@@ -3927,15 +5068,29 @@
         "health": 11000,
         "mainAttack": {
             "name": "Water Balloon",
-            "damagePerHit": [1050, 4200],
-            "damagePerShot": [1050, 4200],
+            "breakdown": "Min 1050 scaled to Max 4200 (Charge-based, 3.5s to max out)",
+            "damagePerHit": [
+                1050,
+                4200
+            ],
+            "projectiles": 1,
+            "damagePerShot": [
+                1050,
+                4200
+            ],
             "maxDPS": 1077,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Min 1050 scaled to Max 4200 (Charge-based, 3.5s to max out)",
-            "range": [3.3, 6.0],
+            "range": [
+                3.3,
+                6.0
+            ],
+            "scaling": null,
             "reloadSeconds": 0.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing",
                 "wallpass"
@@ -3943,10 +5098,26 @@
         },
         "super": {
             "name": "Torpedo Barrage",
-            "damagePerShot": 15840,
             "breakdown": "2640 x 6 (Torpedos) + Piercing",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 15840,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Depth Charge",
+            "breakdown": "Torpedo Barrage fires more torpedos and creates a slowing field on the ground.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -4007,25 +5178,46 @@
         "health": 10400,
         "mainAttack": {
             "name": "Groundbreaker",
+            "breakdown": "Area of Effect around self",
             "damagePerHit": 2480,
+            "projectiles": 1,
             "damagePerShot": 2480,
             "maxDPS": 1378,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Area of Effect around self",
             "range": 3.3,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "wallpass"
             ]
         },
         "super": {
             "name": "Jackhammer",
-            "damagePerShot": 0,
             "breakdown": "Pulls enemies in an area to Jacky",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 3.67,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Earthquake",
+            "breakdown": "Jacky's Super lasts 2 seconds longer and continuously damages enemies inside the pull area.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -4090,15 +5282,20 @@
         "health": 7400,
         "mainAttack": {
             "name": "Work Hard, Play Hard",
+            "breakdown": "Switches between Damage (Work Mode) and Heal (Party Mode)",
             "damagePerHit": 1500,
+            "projectiles": 1,
             "damagePerShot": 1500,
             "maxDPS": 1000,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Switches between Damage (Work Mode) and Heal (Party Mode)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "heal"
@@ -4106,10 +5303,26 @@
         },
         "super": {
             "name": "Mix It Up!",
-            "damagePerShot": 0,
             "breakdown": "Switches modes (Heals/Speeds up allies on use)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 4.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Crowd-Pleaser",
+            "breakdown": "Super cooldown is massively reduced, and each Super activation increases the effects.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -4172,29 +5385,53 @@
         "health": 6800,
         "mainAttack": {
             "name": "Sound Check",
+            "breakdown": "Linear Cone (Range increases with charge)",
             "damagePerHit": 2200,
+            "projectiles": 1,
             "damagePerShot": 2200,
             "maxDPS": 1467,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Linear Cone (Range increases with charge)",
-            "range": [4.0, 8.0],
+            "range": [
+                4.0,
+                8.0
+            ],
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing"
             ]
         },
         "super": {
             "name": "Air Drop",
-            "damagePerShot": 11200,
             "breakdown": "1600 x 7 (Bombs) + Flight",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 11200,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "teleport",
                 "invulnerable"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Drone Strike",
+            "breakdown": "Air Drop fires 50% faster and spawns 4 mini-bombs upon impact.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -4254,25 +5491,46 @@
         "health": 6600,
         "mainAttack": {
             "name": "Shock Rifle",
+            "breakdown": "Single Projectile (Bounces to 2 targets)",
             "damagePerHit": 2120,
+            "projectiles": 1,
             "damagePerShot": 2120,
             "maxDPS": 1178,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single Projectile (Bounces to 2 targets)",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "crowdControl"
             ]
         },
         "super": {
             "name": "Scrappy!",
-            "damagePerShot": 520,
             "breakdown": "Deploys Scrappy Turret (Shots per second)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 520,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Full Circuit",
+            "breakdown": "Scrappy Turret shoots more projectiles, has more health, and is bigger.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -4333,23 +5591,46 @@
         "health": 7000,
         "mainAttack": {
             "name": "Elemental Energy",
+            "breakdown": "Artillery (Varies by terrain)",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 1250,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Artillery (Varies by terrain)",
             "range": 6.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "From the Other Side",
-            "damagePerShot": 1600,
             "breakdown": "Summons Gris-Gris (Voodoo Doll Spawner)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1600,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "summon"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Bokor",
+            "breakdown": "Gris-Gris is larger, has bigger needles, higher damage, higher movement speed and more health.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "summon"
             ]
@@ -4418,26 +5699,65 @@
         "health": 8200,
         "mainAttack": {
             "name": "Wind Scythe",
-            "damagePerHit": [1500, 2475],
-            "damagePerShot": [1500, 2475],
-            "maxDPS": [1500, 2475],
-            "ammo": 3,
-            "projectiles": [1, 1],
-            "shape": ["singleShot", "singleShot"],
             "breakdown": "Single Projectile (Returns to Kaze)",
+            "damagePerHit": [
+                1500,
+                2475
+            ],
+            "projectiles": [
+                1,
+                1
+            ],
+            "damagePerShot": [
+                1500,
+                2475
+            ],
+            "maxDPS": [
+                1500,
+                2475
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "singleShot"
+            ],
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Fan Storm",
-            "damagePerShot": [2600, 2720],
             "breakdown": "Creates a large, damaging tornado",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": [
+                2600,
+                2720
+            ],
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "control"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Great Tempest",
+            "breakdown": "Windstorm Super is 40% larger and pulls enemies stronger.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 855,
         "gadgets": [
@@ -4497,15 +5817,35 @@
         "health": 8000,
         "mainAttack": {
             "name": "Dash 'n' Slash",
-            "damagePerHit": [1500, 2000],
-            "damagePerShot": [1500, 2000],
-            "maxDPS": [1500, 2000],
-            "ammo": 3,
-            "projectiles": [1, 1],
-            "shape": ["singleShot", "singleShot"],
             "breakdown": "Alternates: Dash (1500) / Slash (2000)",
+            "damagePerHit": [
+                1500,
+                2000
+            ],
+            "projectiles": [
+                1,
+                1
+            ],
+            "damagePerShot": [
+                1500,
+                2000
+            ],
+            "maxDPS": [
+                1500,
+                2000
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "singleShot"
+            ],
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "piercing"
@@ -4513,13 +5853,31 @@
         },
         "super": {
             "name": "Slashimi",
-            "damagePerShot": 5200,
             "breakdown": "2600 x 2 (Invulnerable X-Slashes)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 5200,
+            "maxDPS": null,
             "range": 7.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "multi-shot",
                 "piercing"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Kizu",
+            "breakdown": "Hypercharge Super gains a strong pull effect, dragging enemies to the epicenter of the slashes.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "stun"
             ]
         },
         "speedUnits": 855,
@@ -4582,27 +5940,50 @@
         "health": 6200,
         "mainAttack": {
             "name": "Claws / Yarn Balls",
+            "breakdown": "Melee (Claws) / Area (Yarn Balls)",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 2500,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Melee (Claws) / Area (Yarn Balls)",
             "range": 3.7,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Carry Me",
-            "damagePerShot": 2000,
             "breakdown": "Leap to Enemy/Ally + Damage/Heal Over Time",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 6.6,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun",
                 "crowdControl",
                 "heal"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Making Biscuits",
+            "breakdown": "On enemy, Super stuns and deals damage. On friendly, Yarn Balls have longer range.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "stun"
             ]
         },
         "speedUnits": 855,
@@ -4667,23 +6048,44 @@
         "health": 6000,
         "mainAttack": {
             "name": "Ticket Dispenser",
+            "breakdown": "1400 x 2 (Double explosion)",
             "damagePerHit": 1400,
+            "projectiles": 2,
             "damagePerShot": 2800,
             "maxDPS": 1272,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "scattered",
-            "breakdown": "1400 x 2 (Double explosion)",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 2.2,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Call for Backup",
-            "damagePerShot": 600,
             "breakdown": "Summons Lawrie (Bot with 6000 HP)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 600,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Three-Bot Problem",
+            "breakdown": "Larry calls for backup, summoning a 2nd prototype Lawrie bot with boosted stats.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -4744,26 +6146,47 @@
         "health": 6600,
         "mainAttack": {
             "name": "Shuriken",
+            "breakdown": "960 x 4 (Decreases with distance)",
             "damagePerHit": 960,
+            "projectiles": 4,
             "damagePerShot": 3840,
             "maxDPS": 2021,
             "ammo": 3,
-            "projectiles": 4,
             "shape": "multiShot",
-            "breakdown": "960 x 4 (Decreases with distance)",
             "range": 9.67,
+            "scaling": null,
             "reloadSeconds": 1.9,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Smoke Bomb",
-            "damagePerShot": 0,
             "breakdown": "Invisible for 6 seconds",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "invisible"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Shadow Realm",
+            "breakdown": "Super creates illusions that can now attack enemies.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 855,
         "gadgets": [
@@ -4825,25 +6248,48 @@
         "health": 8400,
         "mainAttack": {
             "name": "Spiky Attack",
+            "breakdown": "Piercing (Super charges on proximity)",
             "damagePerHit": 2120,
+            "projectiles": 1,
             "damagePerShot": 2120,
             "maxDPS": 2120,
             "ammo": 2,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Piercing (Super charges on proximity)",
             "range": 2,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing"
             ]
         },
         "super": {
             "name": "Shadow Realm",
-            "damagePerShot": 1000,
             "breakdown": "Teleports to enemy hit (Damage on landing)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1000,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "teleport"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Backstab",
+            "breakdown": "Super bounces to the next nearest enemy, and Lily is fully healed upon returning to the Shadow Realm.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "teleport"
             ]
@@ -4907,26 +6353,47 @@
         "health": 8000,
         "mainAttack": {
             "name": "Diamond Eyes",
+            "breakdown": "560 x 6 (Piercing Projectiles)",
             "damagePerHit": 560,
+            "projectiles": 6,
             "damagePerShot": 3360,
             "maxDPS": 1976,
             "ammo": 3,
-            "projectiles": 6,
             "shape": "multiShot",
-            "breakdown": "560 x 6 (Piercing Projectiles)",
             "range": 9,
+            "scaling": null,
             "reloadSeconds": 1.7,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Ego",
-            "damagePerShot": 3360,
             "breakdown": "560 x 6 Summons a clone that mirrors her actions",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3360,
+            "maxDPS": null,
             "range": 9,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "turret"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Mega Ego",
+            "breakdown": "Lola summons two Ego clones with her Super.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -4986,28 +6453,49 @@
         "health": 7000,
         "mainAttack": {
             "name": "Frosty Shot",
+            "breakdown": "880 x 3 (Freeze effect)",
             "damagePerHit": 880,
+            "projectiles": 3,
             "damagePerShot": 2640,
             "maxDPS": 2400,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "880 x 3 (Freeze effect)",
             "range": 9.3,
+            "scaling": null,
             "reloadSeconds": 1.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "stun"
             ]
         },
         "super": {
             "name": "SuperCool",
-            "damagePerShot": 800,
             "breakdown": "Area Damage over Time + Freeze",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 800,
+            "maxDPS": null,
             "range": 7.33,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Blizzard",
+            "breakdown": "Super is larger and slows down enemies caught inside by 60%.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -5067,25 +6555,52 @@
         "health": 7000,
         "mainAttack": {
             "name": "Good Morning Star",
-            "damagePerHit": [1200, 1600],
+            "breakdown": "1200 (Throw) + 1600 (Return), 2s per cycle without reload delay",
+            "damagePerHit": [
+                1200,
+                1600
+            ],
+            "projectiles": 2,
             "damagePerShot": 2800,
             "maxDPS": 1400,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1200 (Throw) + 1600 (Return), 2s per cycle without reload delay",
             "range": 8,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing"
             ]
         },
         "super": {
             "name": "Blast Beat",
-            "damagePerShot": 7200,
             "breakdown": "3-Stage Explosion (2000+2400+2800 on final hit) + Snare",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 7200,
+            "maxDPS": null,
             "range": 8,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "piercing",
+                "stun"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Drum Solo",
+            "breakdown": "The final explosion from Lumi's Super has an extra blast on both sides.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "piercing",
                 "stun"
@@ -5154,23 +6669,44 @@
         "health": 8000,
         "mainAttack": {
             "name": "Pumped Up!",
+            "breakdown": "Projectile (Faster further away)",
             "damagePerHit": 3000,
+            "projectiles": 1,
             "damagePerShot": 3000,
             "maxDPS": 2000,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Projectile (Faster further away)",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Seismic Slam",
-            "damagePerShot": 2480,
             "breakdown": "Area Damage + Knockback/Slow",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2480,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Quake",
+            "breakdown": "Super creates a trail of fire that deals damage over time and lasts 5 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -5233,27 +6769,51 @@
         "health": 6000,
         "mainAttack": {
             "name": "Candy Blast",
+            "breakdown": "Max damage (Charged shot)",
             "damagePerHit": 2800,
+            "projectiles": 1,
             "damagePerShot": 2800,
             "maxDPS": 1866,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Max damage (Charged shot)",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Sugar Rush",
-            "damagePerShot": 5000,
             "breakdown": "Continuous Beam (Piercing)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 5000,
+            "maxDPS": null,
             "range": 30.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "piercing",
                 "wallpass",
                 "heist-attacker"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Mandy's Wrath",
+            "breakdown": "Sugar Rush Super now slows enemies for 3 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "piercing",
+                "wallpass"
             ]
         },
         "speedUnits": 750,
@@ -5319,25 +6879,46 @@
         "health": 7000,
         "mainAttack": {
             "name": "Faster Blaster",
+            "breakdown": "640 x 4 (Shots)",
             "damagePerHit": 640,
+            "projectiles": 4,
             "damagePerShot": 2560,
             "maxDPS": 1969,
             "ammo": 3,
-            "projectiles": 4,
             "shape": "multiShot",
-            "breakdown": "640 x 4 (Shots)",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Take Off",
-            "damagePerShot": 0,
             "breakdown": "+30% Speed Boost to allies",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Infinite Loop",
+            "breakdown": "Super grants infinite ammo for 5 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -5398,26 +6979,47 @@
         "health": 6600,
         "mainAttack": {
             "name": "Ragequit",
+            "breakdown": "",
             "damagePerHit": 2520,
+            "projectiles": 1,
             "damagePerShot": 2520,
             "maxDPS": 1482,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "",
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 1.7,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Critical Success",
-            "damagePerShot": 0,
             "breakdown": "Meeple cheats, somehow rolling a NAT21 on a d20, allowing all team projectiles in the Super area to pierce through environment onds.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 4.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Last Rulebender",
+            "breakdown": "Super covers a larger area and allows Meeple and teammates to walk through walls and over water.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -5477,23 +7079,65 @@
         "health": 12200,
         "mainAttack": {
             "name": "Mega Bolt",
-            "damagePerHit": [800, 300],
-            "damagePerShot": [1600, 4800],
-            "maxDPS": [1231, 3692],
-            "ammo": 3,
-            "projectiles": [2, 16],
-            "shape": ["multiShot", "multiShot"],
             "breakdown": "300 x 16 (Projectiles) - *Mech Mode*; 800 x 2 - *Pilot Mode*",
-            "range": [9.0, 7.3],
-            "reloadSeconds": [1.3, 2.0],
+            "damagePerHit": [
+                800,
+                300
+            ],
+            "projectiles": [
+                2,
+                16
+            ],
+            "damagePerShot": [
+                1600,
+                4800
+            ],
+            "maxDPS": [
+                1231,
+                3692
+            ],
+            "ammo": 3,
+            "shape": [
+                "multiShot",
+                "multiShot"
+            ],
+            "range": [
+                9.0,
+                7.3
+            ],
+            "scaling": null,
+            "reloadSeconds": [
+                1.3,
+                2.0
+            ],
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Feel the Steel",
-            "damagePerShot": 3400,
             "breakdown": "Summons the Mega Mech (Mech Health: 7400 HP)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3400,
+            "maxDPS": null,
             "range": 1.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Ultimate Mech",
+            "breakdown": "Mega Mech gains a permanent 15% damage reduction.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -5554,26 +7198,58 @@
         "health": 8000,
         "mainAttack": {
             "name": "Melody",
-            "damagePerHit": [920, 1840],
-            "damagePerShot": [920, 1840],
-            "maxDPS": [613, 1840],
-            "ammo": 3,
-            "projectiles": 1,
-            "shape": "singleShot",
             "breakdown": "Creates a rotating note on hit",
+            "damagePerHit": [
+                920,
+                1840
+            ],
+            "projectiles": 1,
+            "damagePerShot": [
+                920,
+                1840
+            ],
+            "maxDPS": [
+                613,
+                1840
+            ],
+            "ammo": 3,
+            "shape": "singleShot",
             "range": 8.0,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Interlude",
-            "damagePerShot": 0,
             "breakdown": "Dashes in target direction (up to 3 charges)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 5.3,
-            "chargeRate": 1.0,
-            "tags": []
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Encore",
+            "breakdown": "Super dashes leave behind damaging musical notes and she gets an extra Super charge.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "damage"
+            ]
         },
         "speedUnits": 750,
         "gadgets": [
@@ -5635,27 +7311,50 @@
         "health": 7000,
         "mainAttack": {
             "name": "Mic BOOM!",
+            "breakdown": "Jump + Area Damage on Landing",
             "damagePerHit": 2280,
+            "projectiles": 1,
             "damagePerShot": 2280,
             "maxDPS": 950,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Jump + Area Damage on Landing",
             "range": 4.0,
+            "scaling": null,
             "reloadSeconds": 2.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "wallpass"
             ]
         },
         "super": {
             "name": "Out of Frame",
-            "damagePerShot": 4760,
             "breakdown": "7s fly, Jump + Invulnerability + Area Damage on Landing",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4760,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "teleport"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Sound Check",
+            "breakdown": "Out of Frame Super stuns nearby enemies after landing for 1.5 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "stun"
             ]
         },
         "speedUnits": 855,
@@ -5720,26 +7419,55 @@
         "health": 7200,
         "mainAttack": {
             "name": "Capoeira Combo",
-            "damagePerHit": [1600, 2000, 3600],
+            "breakdown": "3-stage Melee Combo (Heals on 3rd hit)",
+            "damagePerHit": [
+                1600,
+                2000,
+                3600
+            ],
+            "projectiles": 1,
             "damagePerShot": 7200,
             "maxDPS": 1714,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "3-stage Melee Combo (Heals on 3rd hit)",
-            "range": [8.0, 6.3, 5.6],
+            "range": [
+                8.0,
+                6.3,
+                5.6
+            ],
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Furacão 3000",
-            "damagePerShot": 2000,
             "breakdown": "Pulls enemies into a damaging hurricane",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Mina's Fury",
+            "breakdown": "Super is 30% larger and gains a pull effect, bringing enemies closer to the center.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -5799,15 +7527,35 @@
         "health": 7200,
         "mainAttack": {
             "name": "Muddy Attack",
-            "damagePerHit": [1000, 1000],
-            "damagePerShot": [1000, 3000],
-            "maxDPS": [667, 2000],
-            "ammo": 3,
-            "projectiles": [1, 3],
-            "shape": ["singleShot", "multiShot"],
             "breakdown": "Single projectile (splits into 3 on contact)",
+            "damagePerHit": [
+                1000,
+                1000
+            ],
+            "projectiles": [
+                1,
+                3
+            ],
+            "damagePerShot": [
+                1000,
+                3000
+            ],
+            "maxDPS": [
+                667,
+                2000
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "multiShot"
+            ],
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot",
                 "piercing"
@@ -5815,12 +7563,30 @@
         },
         "super": {
             "name": "Driller",
-            "damagePerShot": 21440,
             "breakdown": "1200 x 2 + 560 x 34 pulses, Drills underground (Damage + Stun on impact)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 21440,
+            "maxDPS": null,
             "range": 8.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "piercing",
+                "wallpass"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Big Cheese",
+            "breakdown": "Driller form lasts longer and can dash faster.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
                 "wallpass"
             ]
         },
@@ -5881,23 +7647,44 @@
         "health": 8000,
         "mainAttack": {
             "name": "Shovel Swing",
+            "breakdown": "Dash Attack + Heal (Trait)",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 834,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Dash Attack + Heal (Trait)",
             "range": 2.7,
+            "scaling": null,
             "reloadSeconds": 2.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Life Blood",
-            "damagePerShot": 1800,
             "breakdown": "Dash + Heal (2250 HP)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1800,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Grim Reaping",
+            "breakdown": "His longer dash also fires his Super.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 855,
@@ -5958,25 +7745,48 @@
         "health": 7400,
         "mainAttack": {
             "name": "Hurtful Luggage",
+            "breakdown": "1520 x 2 (Bounce/Split Damage)",
             "damagePerHit": 1520,
+            "projectiles": 2,
             "damagePerShot": 3040,
             "maxDPS": 1900,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1520 x 2 (Bounce/Split Damage)",
             "range": 7.0,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "wallpass"
             ]
         },
         "super": {
             "name": "Service Bell",
-            "damagePerShot": 0,
             "breakdown": "Deploys Home Base (Porter Spawner)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "spawn"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Luggage Drop",
+            "breakdown": "Home Base summons 2 Porters at once and Porters have a 30% speed boost.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "spawn"
             ]
@@ -6043,15 +7853,23 @@
         "health": 6800,
         "mainAttack": {
             "name": "Ssssnake Delivery",
-            "damagePerHit": [600, 1200],
+            "breakdown": "600 (jar-hit) or 1200 x DistanceScaler (snake) + 700x2 pulse (Snake poison), direct hit gets 720 hit damage, penatration gets 600",
+            "damagePerHit": [
+                600,
+                1200
+            ],
+            "projectiles": 3,
             "damagePerShot": 2600,
             "maxDPS": 2250,
             "ammo": 1,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "600 (jar-hit) or 1200 x DistanceScaler (snake) + 700x2 pulse (Snake poison), direct hit gets 720 hit damage, penatration gets 600",
             "range": 6.0,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing",
                 "poison"
@@ -6059,14 +7877,30 @@
         },
         "super": {
             "name": "Danger Noodles",
-            "damagePerShot": 2900,
             "breakdown": "500 (Jar) +800 x 3 (Snake explosions)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2900,
+            "maxDPS": null,
             "range": 5.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "summon",
                 "poison"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Python Swarm",
+            "breakdown": "Throws 6 jars for her Super instead of 3, leaving poisonous trails.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -6136,23 +7970,44 @@
         "health": 5000,
         "mainAttack": {
             "name": "Trifocal",
+            "breakdown": "1600 x 3 (Projectiles)",
             "damagePerHit": 1600,
+            "projectiles": 3,
             "damagePerShot": 4800,
             "maxDPS": 2666,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "1600 x 3 (Projectiles)",
             "range": 8.67,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Manual Override",
-            "damagePerShot": 3600,
             "breakdown": "Peep Impact Damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3600,
+            "maxDPS": null,
             "range": 30.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Manual Control",
+            "breakdown": "Nani is protected by a 30% shield while Peep is active, and Peep moves 50% faster.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -6215,15 +8070,20 @@
         "health": 8400,
         "mainAttack": {
             "name": "Shockwave",
+            "breakdown": "Piercing Shockwave",
             "damagePerHit": 1920,
+            "projectiles": 1,
             "damagePerShot": 1920,
             "maxDPS": 1746,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Piercing Shockwave",
             "range": 6,
+            "scaling": null,
             "reloadSeconds": 1.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing",
                 "singleShot"
@@ -6231,14 +8091,30 @@
         },
         "super": {
             "name": "Overbear",
-            "damagePerShot": 800,
             "breakdown": "Summons Bruce (Bear companion)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 800,
+            "maxDPS": null,
             "range": 6.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "stun",
                 "spawn"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Double Trouble",
+            "breakdown": "Nita summons two Bruces at once.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -6300,29 +8176,50 @@
         "health": 7000,
         "mainAttack": {
             "name": "Fishing Fury",
+            "breakdown": "Hook strike and stretch",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 20000,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Hook strike and stretch",
             "range": 3.7,
+            "scaling": null,
             "reloadSeconds": 0.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "pull"
             ]
         },
         "super": {
             "name": "Catch of the Day",
-            "damagePerShot": 2500,
             "breakdown": "Dives and emerge, dealing delayed area damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2500,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "area",
                 "delayed"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Abyssal Fury",
+            "breakdown": "Monster fish summons create a permanent slow zone on impact.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 855,
         "gadgets": [
@@ -6390,23 +8287,46 @@
         "health": 10800,
         "mainAttack": {
             "name": "Hypnotic Groove",
+            "breakdown": "Single Projectile (Damage over Time on hit)",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 1111,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single Projectile (Damage over Time on hit)",
             "range": 6.3,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Hypnotize",
-            "damagePerShot": 0,
             "breakdown": "Hypnotizes enemies (Silence/Inability to attack)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 5.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "stun"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Ain't No Half-Supering",
+            "breakdown": "Super now jumps, with a larger area, and won't consume ammo when it starts charging.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "stun"
             ]
@@ -6473,23 +8393,44 @@
         "health": 7200,
         "mainAttack": {
             "name": "Ink Shot",
+            "breakdown": "1000 x 3 (Projectiles)",
             "damagePerHit": 1000,
+            "projectiles": 3,
             "damagePerShot": 3000,
             "maxDPS": 2000,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "1000 x 3 (Projectiles)",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Silence",
-            "damagePerShot": 2040,
             "breakdown": "680 x 3 pulses (Ink Splash + Silence)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2040,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Ink-Sanity",
+            "breakdown": "Super is larger and applies a longer silence effect.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -6550,28 +8491,49 @@
         "health": 10000,
         "mainAttack": {
             "name": "Scrapstorm",
+            "breakdown": "600 x 9 (Scraps)",
             "damagePerHit": 600,
+            "projectiles": 9,
             "damagePerShot": 5400,
             "maxDPS": 4154,
             "ammo": 3,
-            "projectiles": 9,
             "shape": "scattered",
-            "breakdown": "600 x 9 (Scraps)",
             "range": 9,
+            "scaling": null,
             "reloadSeconds": 1.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Healing Turret",
-            "damagePerShot": 0,
             "breakdown": "Heals 720 HP/second to allies inside area",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "heal"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Healing Burst",
+            "breakdown": "The Healing Turret heals 30% stronger and emits a one-time healing burst when activated.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -6633,25 +8595,55 @@
         "health": 8600,
         "mainAttack": {
             "name": "Hot Cookies",
-            "damagePerHit": [560, 980],
-            "damagePerShot": [4557, 5681],
+            "breakdown": "560*h * 6 Fires 6 cookies (Heat Meter effect, each bullet scales differently, heatbar never resets to 0 in practice, so always greater than 560)",
+            "damagePerHit": [
+                560,
+                980
+            ],
+            "projectiles": 6,
+            "damagePerShot": [
+                4557,
+                5681
+            ],
             "maxDPS": 3412,
             "ammo": 3,
-            "projectiles": 6,
             "shape": "multiShot",
-            "breakdown": "560*h * 6 Fires 6 cookies (Heat Meter effect, each bullet scales differently, heatbar never resets to 0 in practice, so always greater than 560)",
             "range": 9.0,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Superheated",
-            "damagePerShot": [4557, 5425],
             "breakdown": "Area Pulse + Knockback",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": [
+                4557,
+                5425
+            ],
+            "maxDPS": null,
             "range": 3.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Superheated Safe",
+            "breakdown": "Super is larger and leaves a damaging area of fire on the ground.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -6716,27 +8708,48 @@
         "health": 7000,
         "mainAttack": {
             "name": "Plunder Shot",
+            "breakdown": "Primary, plus area splash damage",
             "damagePerHit": 980,
+            "projectiles": 2,
             "damagePerShot": 1960,
             "maxDPS": 980,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "scattered",
-            "breakdown": "Primary, plus area splash damage",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Old Lobber",
-            "damagePerShot": 2400,
             "breakdown": "Cannonball Splash Damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2400,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "turret",
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Bomb Storm",
+            "breakdown": "Old Lobber shoots 50% faster and shoots five mortar bombs instead of three.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -6796,23 +8809,44 @@
         "health": 6000,
         "mainAttack": {
             "name": "Pool Sniper",
+            "breakdown": "Generates another ammo around self on hit for pick up; shooting a piercing shot on pick up; otherwise slowly reloads all three shots after out of ammo",
             "damagePerHit": 1900,
+            "projectiles": 1,
             "damagePerShot": 1900,
             "maxDPS": 475,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Generates another ammo around self on hit for pick up; shooting a piercing shot on pick up; otherwise slowly reloads all three shots after out of ammo",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 4.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Fish in a Barrel",
-            "damagePerShot": 2800,
             "breakdown": "Marks an area and shoots a piercing shot at each enemy in the marked area and generates an ammo each around self for pick up",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2800,
+            "maxDPS": null,
             "range": 8.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "",
+            "breakdown": "",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -6873,26 +8907,50 @@
         "health": 5600,
         "mainAttack": {
             "name": "Parasol Shot",
+            "breakdown": "Min 960 to Max 3400 (Distance-based)",
             "damagePerHit": 3600,
+            "projectiles": 1,
             "damagePerShot": 3600,
             "maxDPS": 1566,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Min 960 to Max 3400 (Distance-based)",
             "range": 10.0,
+            "scaling": null,
             "reloadSeconds": 2.3,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Poppin'",
-            "damagePerShot": 7200,
             "breakdown": "1800 x 4 (Grenades) + Jump",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 7200,
+            "maxDPS": null,
             "range": 4.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
+                "wallbreak"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Full Bloom",
+            "breakdown": "Super fires 4 additional grenades in a wider pattern.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "teleport",
                 "wallbreak"
             ]
         },
@@ -6957,15 +9015,20 @@
         "health": 8000,
         "mainAttack": {
             "name": "Power Chord",
+            "breakdown": "Single Target/Piercing",
             "damagePerHit": 1520,
+            "projectiles": 1,
             "damagePerShot": 1520,
             "maxDPS": 3800,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single Target/Piercing",
             "range": 7,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot",
                 "piercing"
@@ -6973,15 +9036,31 @@
         },
         "super": {
             "name": "Encore",
-            "damagePerShot": 0,
             "breakdown": "Heals 4200 (Piercing)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 10.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "multi-shot",
                 "piercing",
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Power Chords",
+            "breakdown": "His next main attack can damage enemies through walls.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -7045,28 +9124,59 @@
         "health": 8200,
         "mainAttack": {
             "name": "Target Acquired",
-            "damagePerHit": [1400, 2800],
-            "damagePerShot": [1400, 2800],
+            "breakdown": "Marks enemy (2-stage attack)",
+            "damagePerHit": [
+                1400,
+                2800
+            ],
+            "projectiles": 1,
+            "damagePerShot": [
+                1400,
+                2800
+            ],
             "maxDPS": 1555,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Marks enemy (2-stage attack)",
             "range": 10,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Splits",
-            "damagePerShot": [2480, 3880, 4960],
             "breakdown": "Splits R-T into 2 forms (R & T), can combine base and body damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": [
+                2480,
+                3880,
+                4960
+            ],
+            "maxDPS": null,
             "range": 2.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Surveillance",
+            "breakdown": "Damaging security lasers surround R-T and his legs after using a Hypercharged Super.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -7126,27 +9236,50 @@
         "health": 6000,
         "mainAttack": {
             "name": "Bouncy Shots",
+            "breakdown": "640 x 5",
             "damagePerHit": 640,
+            "projectiles": 5,
             "damagePerShot": 3200,
             "maxDPS": 2667,
             "ammo": 3,
-            "projectiles": 5,
             "shape": "multiShot",
-            "breakdown": "640 x 5",
             "range": 9.7,
+            "scaling": null,
             "reloadSeconds": 1.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "bouncy"
             ]
         },
         "super": {
             "name": "Trick Shot",
-            "damagePerShot": 8640,
             "breakdown": "720 x 12",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 8640,
+            "maxDPS": null,
             "range": 11.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "bouncy"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Trick Shot",
+            "breakdown": "Rico's Super shoots more bullets.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "piercing"
             ]
         },
         "speedUnits": 750,
@@ -7209,15 +9342,20 @@
         "health": 10800,
         "mainAttack": {
             "name": "Thorn Gloves",
+            "breakdown": "1000 x 3",
             "damagePerHit": 1000,
+            "projectiles": 3,
             "damagePerShot": 3000,
             "maxDPS": 3000,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "1000 x 3",
             "range": 3.7,
+            "scaling": null,
             "reloadSeconds": 1.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot",
                 "piercing"
@@ -7225,11 +9363,29 @@
         },
         "super": {
             "name": "Grow A Bush",
-            "damagePerShot": 0,
             "breakdown": "80% Damage Reduction",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 0,
-            "chargeRate": 1.0,
-            "tags": []
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Grasping Roots",
+            "breakdown": "Super slows down all enemies nearby.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "slow"
+            ]
         },
         "speedUnits": 800,
         "gadgets": [
@@ -7291,23 +9447,44 @@
         "health": 6000,
         "mainAttack": {
             "name": "Double Barrel",
+            "breakdown": "1200 x 2 (Bouncing Projectiles)",
             "damagePerHit": 1200,
+            "projectiles": 2,
             "damagePerShot": 2400,
             "maxDPS": 1714,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1200 x 2 (Bouncing Projectiles)",
             "range": 8.33,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Supply Drop",
-            "damagePerShot": 2000,
             "breakdown": "Airdrop + Knockback + Power-Up",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Goodest Boy",
+            "breakdown": "Super deals 25% more damage and fully charges a Hypercharge.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -7368,28 +9545,49 @@
         "health": 11400,
         "mainAttack": {
             "name": "Knuckle Busters",
+            "breakdown": "1600 x 2 (Melee Swings)",
             "damagePerHit": 1600,
+            "projectiles": 2,
             "damagePerShot": 3200,
             "maxDPS": 2000,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1600 x 2 (Melee Swings)",
             "range": 3.0,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Heavy Metal",
-            "damagePerShot": 2400,
             "breakdown": "Knuckle Busters Throw (2400) / Retrieve (1400)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2400,
+            "maxDPS": null,
             "range": 7.33,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "piercing"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Heavy Duty",
+            "breakdown": "Super creates a slowing field around the retrieved Knuckle Busters.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 800,
         "gadgets": [
@@ -7449,15 +9647,20 @@
         "health": 8200,
         "mainAttack": {
             "name": "Pebble Blast",
+            "breakdown": "Piercing Projectile",
             "damagePerHit": 1800,
+            "projectiles": 1,
             "damagePerShot": 1800,
             "maxDPS": 1000,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Piercing Projectile",
             "range": 6.0,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot",
                 "piercing"
@@ -7465,10 +9668,28 @@
         },
         "super": {
             "name": "Sandstorm",
-            "damagePerShot": 0,
             "breakdown": "Creates area where allies are invisible",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "invisible"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Swift Winds",
+            "breakdown": "Allies are 20% faster inside the storm; enemies are silenced for 0.5 second.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "invisible"
             ]
@@ -7533,15 +9754,35 @@
         "health": 7400,
         "mainAttack": {
             "name": "Shadow Strike",
-            "damagePerHit": [1600, 3200],
-            "damagePerShot": [1600, 3200],
-            "maxDPS": [1600, 3200],
-            "ammo": 3,
-            "projectiles": [1, 1],
-            "shape": ["singleShot", "singleShot"],
             "breakdown": "Single piercing projectile (Decays over distance)",
+            "damagePerHit": [
+                1600,
+                3200
+            ],
+            "projectiles": [
+                1,
+                1
+            ],
+            "damagePerShot": [
+                1600,
+                3200
+            ],
+            "maxDPS": [
+                1600,
+                3200
+            ],
+            "ammo": 3,
+            "shape": [
+                "singleShot",
+                "singleShot"
+            ],
             "range": 3.7,
+            "scaling": null,
             "reloadSeconds": 0.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing",
                 "wallpass"
@@ -7549,13 +9790,29 @@
         },
         "super": {
             "name": "INCORPOREAL FORM",
-            "damagePerShot": 0,
             "breakdown": "Shade leaves the physical world and can move directly through the environment. It also gains a movement speed boost.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 3.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "The Frightener",
+            "breakdown": "Super also stuns all nearby enemies and deals maximum damage, regardless of distance.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 855,
         "gadgets": [
@@ -7615,23 +9872,44 @@
         "health": 7800,
         "mainAttack": {
             "name": "Buckshot",
+            "breakdown": "600 x 5",
             "damagePerHit": 600,
+            "projectiles": 5,
             "damagePerShot": 3000,
             "maxDPS": 2000,
             "ammo": 3,
-            "projectiles": 5,
             "shape": "scattered",
-            "breakdown": "600 x 5",
             "range": 7.67,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Super Shell",
-            "damagePerShot": 5760,
             "breakdown": "640 x 9",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 5760,
+            "maxDPS": null,
             "range": 7.67,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Double Barrel",
+            "breakdown": "Super Shell is 33% larger.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -7692,28 +9970,49 @@
         "health": 6800,
         "mainAttack": {
             "name": "BINARY STARR",
+            "breakdown": "Sirius conjures two projectiles, a Starr Bomb that deals area damage and a Shadow Strike that hits a single target. Sirius will collect a Brawler Shadow on every 4th hit. Sirius can store 3 Brawler Shadows at a time.",
             "damagePerHit": 600,
+            "projectiles": 2,
             "damagePerShot": 1200,
             "maxDPS": 750,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "Sirius conjures two projectiles, a Starr Bomb that deals area damage and a Shadow Strike that hits a single target. Sirius will collect a Brawler Shadow on every 4th hit. Sirius can store 3 Brawler Shadows at a time.",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "piercing"
             ]
         },
         "super": {
             "name": "SHADOW SUMMON",
-            "damagePerShot": -1,
             "breakdown": "Sirius unleashes all collected Brawler Shadows into the world. Shadows will take on the characteristics of their Brawler counterpart, like attacks and health. Sirius can instruct Shadows to do his bidding! Tap for them to return and follow Sirius, or aim to give them an area to guard. Brawler Shadow stats are a 55% of their base Brawler.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": -1,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "summon"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Event Horizon",
+            "breakdown": "Super gravitational pull strength is doubled and lasts 2 seconds longer.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -7781,25 +10080,48 @@
         "health": 6000,
         "mainAttack": {
             "name": "Spike Ball",
+            "breakdown": "1080 x 7 (Main + Spikes)",
             "damagePerHit": 1080,
+            "projectiles": 7,
             "damagePerShot": 7560,
             "maxDPS": 3780,
             "ammo": 3,
-            "projectiles": 7,
             "shape": "scattered",
-            "breakdown": "1080 x 7 (Main + Spikes)",
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Thorn Trap",
-            "damagePerShot": 800,
             "breakdown": "800 x 5 (Damage per second + Slow)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 800,
+            "maxDPS": null,
             "range": 7.7,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "slow"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Blooming Season",
+            "breakdown": "Super creates a 20% larger area.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "slow"
             ]
@@ -7866,25 +10188,46 @@
         "health": 6400,
         "mainAttack": {
             "name": "Seed Bomb",
+            "breakdown": "Explosive Seed",
             "damagePerHit": 2200,
+            "projectiles": 1,
             "damagePerShot": 2200,
             "maxDPS": 1466,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Explosive Seed",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Plant Food",
-            "damagePerShot": 0,
             "breakdown": "Creates a temporary wall/barrier",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Wall Maker",
+            "breakdown": "Sprout's Super creates a larger wall that immediately detonates, leaving a damaging area.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -7945,28 +10288,49 @@
         "health": 7600,
         "mainAttack": {
             "name": "Sticky Bomb",
+            "breakdown": "Delayed Area Explosion",
             "damagePerHit": 2320,
+            "projectiles": 1,
             "damagePerShot": 2320,
             "maxDPS": 1105,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Delayed Area Explosion",
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 2.1,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "Big Blobs",
-            "damagePerShot": 12000,
             "breakdown": "2000 x 6 (Blobs spread out and explode)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 12000,
+            "maxDPS": null,
             "range": 8.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "slow"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Bouncy Blob",
+            "breakdown": "Super Blobs are larger, have increased range, and stick to the ground for a short time.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -8032,27 +10396,50 @@
         "health": 7400,
         "mainAttack": {
             "name": "NOVA HAIR, GO!",
+            "breakdown": "Starr Nova uses her glorious anime hair as a weapon, firing 2 blonde projectiles.",
             "damagePerHit": 960,
+            "projectiles": 2,
             "damagePerShot": 1920,
             "maxDPS": 1200,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "Starr Nova uses her glorious anime hair as a weapon, firing 2 blonde projectiles.",
             "range": 5.7,
+            "scaling": null,
             "reloadSeconds": 1.6,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "straight"
             ]
         },
         "super": {
             "name": "NOVA CRYSTAL, TRANSFORM!",
-            "damagePerShot": 19800,
             "breakdown": "8 hits with increasing damage from 2200 to 2640, i.e., [2200, 2288, 2376, 2464, 2552, 2640, 2640, 2640], Starr Nova dashes and transforms into her ultimate form, conjuring her Nova sword! She gains movement speed, converts dealt damage to health, and her main attack changes shape. Transformation lasts sec., healing from damage bt 30% per hit",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 19800,
+            "maxDPS": null,
             "range": 5.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "dash"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Starr Nova: The Hypercharge",
+            "breakdown": "Gain invulnerability and unlimited ammo",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
+                "invulnerability"
             ]
         },
         "speedUnits": 855,
@@ -8124,28 +10511,49 @@
         "health": 7000,
         "mainAttack": {
             "name": "Razzle Dazzle",
+            "breakdown": "1080 x 2 (Projectiles)",
             "damagePerHit": 1080,
+            "projectiles": 2,
             "damagePerShot": 2160,
             "maxDPS": 1440,
             "ammo": 3,
-            "projectiles": 2,
             "shape": "multiShot",
-            "breakdown": "1080 x 2 (Projectiles)",
             "range": 7.7,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Nitro Boost",
-            "damagePerShot": 2400,
             "breakdown": "Trail Fire 400 x 7 pulses",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2400,
+            "maxDPS": null,
             "range": 2.7,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "burn"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Stunt Show",
+            "breakdown": "Stu's next 3 Supers are automatically charged, and each Super creates an oil slick that slows enemies.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -8207,28 +10615,52 @@
         "health": 6600,
         "mainAttack": {
             "name": "Plasma Blast",
+            "breakdown": "Single Shot (splits on contact)",
             "damagePerHit": 2360,
+            "projectiles": 1,
             "damagePerShot": 2360,
             "maxDPS": 1180,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Single Shot (splits on contact)",
-            "range": [6.7, 9],
+            "range": [
+                6.7,
+                9
+            ],
+            "scaling": null,
             "reloadSeconds": 2.0,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot"
             ]
         },
         "super": {
             "name": "To The Max!",
-            "damagePerShot": 2000,
             "breakdown": "Jump/Upgrade + Area Damage",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 2000,
+            "maxDPS": null,
             "range": 3.3,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "wallpass"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Full Charge",
+            "breakdown": "Surge instantly reaches max upgrade level (Stage 4) and gains a temporary shield.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 650,
         "gadgets": [
@@ -8288,25 +10720,49 @@
         "health": 6600,
         "mainAttack": {
             "name": "Triple Tarot",
+            "breakdown": "960 x 3 (Piercing Cards)",
             "damagePerHit": 960,
+            "projectiles": 3,
             "damagePerShot": 2880,
             "maxDPS": 1600,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "960 x 3 (Piercing Cards)",
             "range": 8,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "multi-shot"
             ]
         },
         "super": {
             "name": "Gravity",
-            "damagePerShot": 1600,
             "breakdown": "Pulls enemies to the center (Area Damage)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1600,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "wallbreak",
+                "stun"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Shadow Realm",
+            "breakdown": "Super summons two shadowy shades that follow Tara.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "wallbreak",
                 "stun"
@@ -8379,25 +10835,49 @@
         "health": 4800,
         "mainAttack": {
             "name": "Minimines",
+            "breakdown": "1360 x 3 (Mines)",
             "damagePerHit": 1360,
+            "projectiles": 3,
             "damagePerShot": 4080,
             "maxDPS": 566,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "scattered",
-            "breakdown": "1360 x 3 (Mines)",
             "range": 8.7,
+            "scaling": null,
             "reloadSeconds": 2.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "control"
             ]
         },
         "super": {
             "name": "Headfirst",
-            "damagePerShot": 4000,
             "breakdown": "Head Explosion",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 4000,
+            "maxDPS": null,
             "range": 7.33,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [
+                "wallbreak",
+                "grassbreak"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Headstrong",
+            "breakdown": "Super moves faster and leaving 6 minimines on explosion.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": [
                 "wallbreak",
                 "grassbreak"
@@ -8464,25 +10944,61 @@
         "health": 10400,
         "mainAttack": {
             "name": "Ant Attack!",
-            "damagePerHit": [2800, 3600],
-            "damagePerShot": [2800, 3600],
-            "maxDPS": [1866, 2400],
-            "ammo": 3,
-            "projectiles": [1, 1],
-            "shape": ["scattered", "scattered"],
             "breakdown": "Area Damage (Deals more at the edge)",
+            "damagePerHit": [
+                2800,
+                3600
+            ],
+            "projectiles": [
+                1,
+                1
+            ],
+            "damagePerShot": [
+                2800,
+                3600
+            ],
+            "maxDPS": [
+                1866,
+                2400
+            ],
+            "ammo": 3,
+            "shape": [
+                "scattered",
+                "scattered"
+            ],
             "range": 3.3,
+            "scaling": null,
             "reloadSeconds": 1.5,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "wallpass"
             ]
         },
         "super": {
             "name": "Driven by Revenge",
-            "damagePerShot": 10800,
             "breakdown": "300*36 Dash through enemies (leaves ant piles, bounces off walls)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 10800,
+            "maxDPS": null,
             "range": 7.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Retread",
+            "breakdown": "Super leaves ants on enemies, which deal gradual damage as well as instantaneous damage.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
@@ -8543,27 +11059,48 @@
         "health": 6800,
         "mainAttack": {
             "name": "Coffee Mug",
+            "breakdown": "Throws a straight-flying, far-reaching coffee cup",
             "damagePerHit": 2200,
+            "projectiles": 1,
             "damagePerShot": 2200,
             "maxDPS": 1518,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "Throws a straight-flying, far-reaching coffee cup",
             "range": 8.3,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Barista Barrage",
-            "damagePerShot": 3200,
             "breakdown": "Fires projectiles that debuff enemies, empowered by collected caterpillars/moths",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 3200,
+            "maxDPS": null,
             "range": 9.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "debuff",
                 "control"
-            ]
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Café Chaos",
+            "breakdown": "Barista Barrage fires additional moth projectiles that track nearby targets automatically.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": []
         },
         "speedUnits": 750,
         "gadgets": [
@@ -8631,15 +11168,20 @@
         "health": 5000,
         "mainAttack": {
             "name": "Blow Dryer",
+            "breakdown": "A wind blast in straight line",
             "damagePerHit": 2000,
+            "projectiles": 1,
             "damagePerShot": 2000,
             "maxDPS": 1428,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "singleShot",
-            "breakdown": "A wind blast in straight line",
             "range": 8.0,
+            "scaling": null,
             "reloadSeconds": 1.4,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "shield"
@@ -8647,12 +11189,30 @@
         },
         "super": {
             "name": "Planet Protector",
-            "damagePerShot": 0,
             "breakdown": "Deploys a shield generator that absorbs 60% of damage taken by Wendy and her teammates within its range.",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 5.0,
-            "chargeRate": 1.0,
+            "shape": null,
             "tags": [
                 "heal",
+                "shield"
+            ],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Green Energy",
+            "breakdown": "Increated shield generator health and absorb 90% of damage taken by Wendy or her teammates.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
+            "tags": [
                 "shield"
             ]
         },
@@ -8727,15 +11287,20 @@
         "health": 7200,
         "mainAttack": {
             "name": "Tadpole",
+            "breakdown": "800 x 3 (Damage over Time ticks)",
             "damagePerHit": 800,
+            "projectiles": 3,
             "damagePerShot": 2400,
             "maxDPS": 800,
             "ammo": 3,
-            "projectiles": 3,
             "shape": "multiShot",
-            "breakdown": "800 x 3 (Damage over Time ticks)",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": [
                 "singleShot",
                 "poison"
@@ -8743,10 +11308,26 @@
         },
         "super": {
             "name": "Mind Control",
-            "damagePerShot": 0,
             "breakdown": "Possesses an enemy Brawler",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 0,
+            "maxDPS": null,
             "range": 6.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Mind Games",
+            "breakdown": "Mind Control Super duration is increased by 2.0 seconds.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 750,
@@ -8805,23 +11386,44 @@
         "health": 6400,
         "mainAttack": {
             "name": "Ta-Da!",
+            "breakdown": "Lightning Strike (Area Damage)",
             "damagePerHit": 1900,
+            "projectiles": 1,
             "damagePerShot": 1900,
             "maxDPS": 1055,
             "ammo": 3,
-            "projectiles": 1,
             "shape": "scattered",
-            "breakdown": "Lightning Strike (Area Damage)",
             "range": 7.3,
+            "scaling": null,
             "reloadSeconds": 1.8,
+            "superChargePerHit": null,
+            "superChargeShots": null,
+            "hyperChargePerHit": null,
+            "hyperChargeShots": null,
             "tags": []
         },
         "super": {
             "name": "Ziggy's Fantastical Storm",
-            "damagePerShot": 1400,
             "breakdown": "Large, moving electrical storm (Slows enemies)",
+            "effect": null,
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": 1400,
+            "maxDPS": null,
             "range": 12.0,
-            "chargeRate": 1.0,
+            "shape": null,
+            "tags": [],
+            "chargeRate": 1.0
+        },
+        "hyper": {
+            "name": "Ziggy's Wrath",
+            "breakdown": "Ziggy's Super is 50% larger and shoots extra lightning bolts.",
+            "damagePerHit": null,
+            "projectiles": null,
+            "damagePerShot": null,
+            "maxDPS": null,
+            "range": null,
+            "shape": null,
             "tags": []
         },
         "speedUnits": 800,
