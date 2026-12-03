@@ -208,7 +208,14 @@ def process_image(image_path, input_dir, resolution=None, magick_cmd=None):
                 f'Multiple input images resolve to the same stitched output: '
                 f'{paths["org"]}')
         shutil.move(str(temp_json_path), str(paths['json']))
-    map_path = find_map_image(map_name)
+    downloaded_maps = pathlib.Path(input_dir) / 'map'
+    if downloaded_maps.is_dir():
+        try:
+            map_path = find_map_image(map_name, downloaded_maps)
+        except FileNotFoundError:
+            map_path = find_map_image(map_name)
+    else:
+        map_path = find_map_image(map_name)
     stitch_map_and_tierlist(map_path, image_path, paths['org'])
     _run_generate(paths['json'], paths['svg'], resolution)
     _run_generate(paths['json'], paths['png'], resolution)

@@ -16,6 +16,8 @@ def test_discover_images_filters_supported_files_and_sorts(tmp_path):
     (tmp_path / 'z.jpg').write_bytes(b'')
     (tmp_path / 'a.PNG').write_bytes(b'')
     (tmp_path / 'notes.txt').write_text('ignore')
+    (tmp_path / 'map').mkdir()
+    (tmp_path / 'map' / 'map.png').write_bytes(b'')
 
     assert [path.name for path in _BATCH.discover_images(tmp_path)] == [
         'a.PNG', 'z.jpg']
@@ -69,7 +71,9 @@ def test_transparent_map_pixels_use_fixed_tierlist_background():
 
 def test_process_image_stitches_map_left_of_tierlist(tmp_path, monkeypatch):
     image_path = tmp_path / 'raw-tierlist.png'
-    map_path = tmp_path / 'Pinball_Dreams.png'
+    map_dir = tmp_path / 'map'
+    map_dir.mkdir()
+    map_path = map_dir / 'Pinball_Dreams.png'
     Image.new('RGB', (4, 2), (255, 0, 0)).save(image_path)
     Image.new('RGB', (1, 1), (0, 0, 255)).save(map_path)
 
@@ -86,8 +90,6 @@ def test_process_image_stitches_map_left_of_tierlist(tmp_path, monkeypatch):
 
     monkeypatch.setattr(_BATCH, '_run_extract', fake_extract)
     monkeypatch.setattr(_BATCH, '_run_generate', lambda *args: None)
-    monkeypatch.setattr(
-        _BATCH, 'find_map_image', lambda _map_name: map_path)
     monkeypatch.setattr(_BATCH, 'convert_png_to_jpg', fake_convert)
 
     paths = _BATCH.process_image(

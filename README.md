@@ -254,6 +254,26 @@ rendered tier legend and avatar underlines use the source header colors, with
 the standard TierMaker palette as a fallback. JPG copies are created from PNGs
 with ImageMagick, which must be installed and available on `PATH`.
 
+### Download DeepDraft map tierlists
+
+The downloader visits [DeepDraft's map tierlist page](https://deepdraft.fr/tierlist/),
+selects each map in **Select Map or Gamemode**, and saves its map artwork under
+`temp/deepdraft/map/` and the original tierlist PNG directly under
+`temp/deepdraft/`. Both folders are created on the first run. The script also
+installs Playwright and Chromium in the user's cache and opens a browser window
+for you to choose the site's privacy option. Setup requires an internet connection.
+
+- macOS: `./ci/download_deepdraft.sh`
+- Windows: `ci\download_deepdraft.bat`
+
+Use `--output PATH` to choose another folder, `--limit 1` to try the first map,
+or `--show-browser` to watch subsequent runs. Files use the map
+label as their name. Existing files are preserved and reported as failures, so
+move them aside before downloading a fresh copy. Run
+`./ci/deepdraft.sh temp/deepdraft` (or `ci\deepdraft.bat temp\deepdraft` on Windows)
+to produce `json/`, `svg/`, `png/`, and `org/` there. That batch command reads
+the original tierlists from the folder root and prefers artwork in `map/`.
+
 ### Brawler stat tierlists
 
 Generate five tierlists directly from `res/spec/all.brawler.json`:
